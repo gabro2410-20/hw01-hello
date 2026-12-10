@@ -1,0 +1,30 @@
+
+# HW01 - Hello
+
+My first JavaScript homework.
+
+## Environment
+
+### Node.js version
+```text
+აქ ჩაწერე node -v-ის რეალური შედეგი
+```
+
+### Git version
+```text
+აქ ჩაწერე git --version-ის რეალური შედეგი
+```
+
+## Program output
+
+Command:
+```bash
+node hello.js
+```
+
+Output:
+```text
+Hello, World!
+I am learning JavaScript.
+My journey to React starts here!
+```
